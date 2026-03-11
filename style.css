@@ -1,0 +1,30 @@
+
+
+body{
+    font-family: Arial;
+}
+
+.span, .link{
+    background-color: tomato;
+}
+
+.img{
+    display: block;
+    object-fit: cover;
+    min-width: 50px;
+    width: 100%;
+    flex: 1;
+    transition: flex .5s;
+}
+
+.img:hover{
+    flex: 4;
+    background-color: green;
+}
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+    overflow: hidden;
+    display: flex;
+}
